@@ -11,13 +11,7 @@ public class NoTerreiroEuPassoPorTi {
 
     public static void noTerreiroEuPassoPorTi(boolean semEspera) {
         System.out.println("No Terreiro, eu passo por ti");
-        if (!semEspera) {
-            // versão lenta, para testes.
-            long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
+
     }
 
     public static void masDaGracaEuVejoTeNua() {
@@ -35,12 +29,6 @@ public class NoTerreiroEuPassoPorTi {
         System.out.println("És mulher da rua");
         // Código de depuração: não corre normalmente!
         final boolean depurar = false;
-        if (depurar) {
-            long fim = System.nanoTime() + 83 * 1000 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
     }
 
     public static void eNoBairroMaisAltoDoSonho() {
@@ -55,10 +43,6 @@ public class NoTerreiroEuPassoPorTi {
     // pausaMs: tempo de espera em milissegundos (0 = sem espera).
     public static void ponhoOFadoQueSoubeInventar(long pausaMs) {
         System.out.println("Ponho o fado que soube inventar");
-        long fim = System.nanoTime() + pausaMs * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void aguardenteDeVidaEMedronho() {
